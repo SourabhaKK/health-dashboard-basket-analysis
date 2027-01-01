@@ -1,6 +1,6 @@
 # Data Processing
 pandas==2.3.3
-numpy==1.24.3
+numpy==1.26.4
 
 # Visualization
 matplotlib==3.10.9
@@ -16,4 +16,4 @@ pytest-cov==7.1.0
 colorama==0.4.6
 
 # Type checking
-mypy==2.4.1
+mypy==2.5.0
